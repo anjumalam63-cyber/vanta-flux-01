@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-graphite-2;
+  }
+
+  html {
+    scroll-behavior: auto;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-void text-paper font-body antialiased;
+    overscroll-behavior: none;
+  }
+
+  ::selection {
+    background: theme('colors.ion');
+    color: theme('colors.void');
+  }
+
+  /* Visible, high-contrast focus ring for keyboard navigation. Never suppressed. */
+  :focus-visible {
+    outline: 2px solid theme('colors.ion');
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: theme('colors.void');
+  }
+  ::-webkit-scrollbar-thumb {
+    background: theme('colors.graphite-2');
+    border-radius: 999px;
+    border: 2px solid theme('colors.void');
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.chrome');
+  }
+}
+
+@layer utilities {
+  .text-gradient-ion {
+    background: linear-gradient(90deg, #4ef0ff 0%, #7c6cff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  }
+
+  .mask-fade-t {
+    mask-image: linear-gradient(to top, black 70%, transparent 100%);
+  }
+}
+
+/* Hide the native cursor only when our custom cursor is active (fine pointers, motion allowed) */
+@media (pointer: fine) {
+  .cursor-active {
+    cursor: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

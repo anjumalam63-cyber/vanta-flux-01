@@ -1,0 +1,27 @@
+import { cn } from '@/lib/utils'
+
+interface SectionHeadingProps {
+  eyebrow: string
+  title: string
+  description?: string
+  align?: 'left' | 'center'
+  className?: string
+}
+
+export function SectionHeading({
+  eyebrow,
+  title,
+  description,
+  align = 'left',
+  className,
+}: SectionHeadingProps) {
+  return (
+    <div className={cn('flex flex-col gap-4', align === 'center' && 'items-center text-center', className)}>
+      <span className="font-mono text-xs uppercase tracking-[0.3em] text-ion">{eyebrow}</span>
+      <h2 className="text-display-lg font-display text-paper">{title}</h2>
+      {description ? (
+        <p className={cn('max-w-xl text-base text-chrome', align === 'center' && 'mx-auto')}>{description}</p>
+      ) : null}
+    </div>
+  )
+}

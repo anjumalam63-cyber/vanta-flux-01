@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" width="1920" height="1200" role="img" aria-label="Abstract dark hexagonal traction pattern">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0b0f"/>
+      <stop offset="100%" stop-color="#14161d"/>
+    </linearGradient>
+    <pattern id="hex" width="86" height="100" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
+      <polygon points="43,0 86,25 86,75 43,100 0,75 0,25" fill="none" stroke="#2a2e3a" stroke-width="2"/>
+    </pattern>
+    <radialGradient id="spot2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#4ef0ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#4ef0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1200" fill="url(#bg2)"/>
+  <rect width="1920" height="1200" fill="url(#hex)"/>
+  <rect width="1920" height="1200" fill="url(#spot2)"/>
+  <rect width="1920" height="1200" fill="#07080c" opacity="0.25"/>
+</svg>

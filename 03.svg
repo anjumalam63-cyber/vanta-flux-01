@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" width="1920" height="1200" role="img" aria-label="Abstract dark scene with a single pool of cyan light">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="60%" stop-color="#0c0d13"/>
+      <stop offset="100%" stop-color="#16141f"/>
+    </linearGradient>
+    <radialGradient id="pool3" cx="50%" cy="40%" r="35%">
+      <stop offset="0%" stop-color="#4ef0ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#4ef0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur3"><feGaussianBlur stdDeviation="60"/></filter>
+  </defs>
+  <rect width="1920" height="1200" fill="url(#bg3)"/>
+  <rect width="1920" height="1200" fill="url(#pool3)"/>
+  <g filter="url(#blur3)" opacity="0.4">
+    <ellipse cx="960" cy="880" rx="520" ry="80" fill="#4ef0ff"/>
+  </g>
+  <rect x="0" y="820" width="1920" height="380" fill="#07080c" opacity="0.6"/>
+</svg>
